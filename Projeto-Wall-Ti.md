@@ -1,5 +1,3 @@
-# Projeto Wall-Ti
-
 # O que andamos fazendo:
 
 TODO: colocar aqui as últimas atualizações
